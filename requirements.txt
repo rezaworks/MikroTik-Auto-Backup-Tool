@@ -4,5 +4,5 @@ SQLAlchemy==2.0.21
 librouteros==3.2.1
 paramiko==3.3.1
 schedule==1.2.1
-python-dotenv==1.0.0
+python-dotenv==1.2.1
 flask-cors==4.0.0
