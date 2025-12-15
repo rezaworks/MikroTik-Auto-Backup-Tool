@@ -1,6 +1,6 @@
 Flask==2.3.3
 Flask-SQLAlchemy==3.0.5
-SQLAlchemy==2.0.21
+SQLAlchemy==2.0.45
 librouteros==3.2.1
 paramiko==3.3.1
 schedule==1.2.1
